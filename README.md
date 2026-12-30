@@ -1,20 +1,61 @@
-## 🧑‍💻 About the Speaker
+# Hi, I'm Nikita Mourya 👋
 
-<img src="https://res.cloudinary.com/dd0fywoos/image/upload/c_thumb,w_500,g_face/v1731485495/Nikita_Mourya_HeadshotPic_mmwpy0.png" alt="Nikita Mourya" align="right" width="200" style="margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://res.cloudinary.com/dd0fywoos/image/upload/c_thumb,w_500,g_face/v1731485495/Nikita_Mourya_HeadshotPic_mmwpy0.png" alt="Nikita Mourya" align="right" width="200" />
 
-Hello! I'm **Nikita Mourya** a passionate **Cloud Enthusiast** with 7+ years of experience in cloud technologies, automation, and DevOps. 🌥️
+**Staff Cloud Platform Engineer at AppDirect · AWS Community Builder (AI) · Women Techmakers Ambassador**
 
-I am deeply passionate about:
-- ☁️ **Cloud Technologies**
-- 🛠️ **Terraform & IaC (Infrastructure as Code)**
-- 🔄 **Automation & GitOps**
-- 🚀 **DevOps Practices**
+I have 8+ years of experience in cloud and DevOps. I build scalable, secure cloud platforms, speak at tech conferences and mentor women in technology.
 
-I hold the following certifications & Awards:
-- 🎓 **AWS Certified Solution Architect – Professional**
-- 🛠️ **Terraform Associate**
-- 🖥️ **AWS Developer Associate**
-- 🌟 **Rising Star Award - Cloud Engineer**
-- 🌟 **Women Change Maker of the Year**
+🌐 [techbynikita.in](https://www.techbynikita.in/) · 📅 [Book a meeting](https://topmate.io/techbynikita)
 
-I strive to help organizations and teams adopt cutting-edge **DevOps** and **Cloud** practices, enabling them to scale and innovate faster. 🌱
+## ☁️ What I do
+
+- **Cloud architecture:** infrastructure strategy and architecture reviews across 20+ AWS accounts
+- **Platform engineering:** Terraform Cloud, Kubernetes (EKS) and infrastructure automation
+- **Security and compliance:** HIPAA-compliant security, WAF policies and governance
+- **AI:** custom AI agents for engineering workflows and fine-tuning models on Amazon Bedrock
+
+## 🛠️ Tools I work with
+
+| Area | Tools |
+|---|---|
+| Cloud | AWS, Azure, GCP |
+| Infrastructure as Code | Terraform, Terraform Cloud, CloudFormation, CDK, Ansible |
+| DevOps | Kubernetes (EKS), Docker, Helm, ArgoCD, GitHub Actions, Jenkins |
+| AI | Agentic AI, Amazon Bedrock, RAG, Kiro, Cursor, GitHub Copilot |
+| Observability | Datadog, Prometheus, Grafana, ELK Stack, CloudWatch |
+| Programming | Python, Bash |
+
+## 🎓 Certifications
+
+- AWS Certified Generative AI Developer – Professional
+- AWS Solutions Architect – Professional
+- AWS Certified AI Practitioner (Early Adopter)
+- AWS Certified Developer – Associate
+- AWS Solutions Architect – Associate
+- HashiCorp Certified: Terraform Associate
+
+## 🏆 Awards
+
+- Commitment to Excellence Award, AppDirect (2025)
+- Value Awards Nomination, AppDirect (2025)
+- Applause Award, AppDirect (2025)
+- Women Change Maker of the Year (2024)
+- Rising Star Award, Western Union (2022)
+- Above and Beyond Award, Radix Health (2020)
+
+## 🎤 Speaking in 2026
+
+- AWS Student Community Day in Nagpur, Bhilai and Thane
+- DevFest Raipur: "From Gemini to Agents: Building Intelligent Workflows"
+- International Women's Day, Raipur: She Codes The Future
+
+See photos and more in my [2026 recap](https://www.techbynikita.in/#recap).
+
+## 🤝 Connect with me
+
+- **AWS Builder Center:** [join me and follow @nikita95](https://builder.aws.com?inviteId=6224b2fc-2433-470e-a252-5b2d5a07777f) to read my articles
+- **LinkedIn:** [nikita-mourya](https://www.linkedin.com/in/nikita-mourya/)
+- **YouTube:** [@techbynikita](https://www.youtube.com/@techbynikita)
+- **Medium:** [@techbynikita7](https://medium.com/@techbynikita7)
+- **Instagram:** [techbynikita](https://www.instagram.com/techbynikita/)
